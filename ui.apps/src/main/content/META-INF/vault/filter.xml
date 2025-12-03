@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/mlcinsignia/clientlibs"/>
+    <filter root="/apps/mlcinsignia/components"/>
+    <filter root="/apps/mlcinsignia/i18n"/>
+</workspaceFilter>
