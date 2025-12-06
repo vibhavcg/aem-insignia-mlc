@@ -17,16 +17,18 @@
       
   <modelVersion>4.0.0</modelVersion>
       
-  <groupId>com.insignia.aem.sites</groupId>
+  <parent>
+      <groupId>com.insignia</groupId>
+      <artifactId>aem-parent</artifactId>
+      <version>${revision}</version>
+      <relativePath>../pom.xml</relativePath>
+  </parent>
       
-  <artifactId>aem-insignia-mlc</artifactId>
       
+  <artifactId>aem-insignia-mlc</artifactId>     
   <packaging>pom</packaging>
-      
-  <version>0.0.1-SNAPSHOT</version>
-      
-  <name>Insignia Sites Project</name>
-      
+  <version>${revision}</version>
+  <name>Insignia Sites Project</name>    
   <description>Insignia Sites Project</description>
       
   <modules>
